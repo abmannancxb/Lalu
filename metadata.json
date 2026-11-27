@@ -1,0 +1,6 @@
+{
+  "name": "LALU",
+  "description": "Native Android AI phone agent in Bengali built with Kotlin, Jetpack Compose, and Material3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
