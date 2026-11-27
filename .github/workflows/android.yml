@@ -26,14 +26,7 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Ensure Gradle wrapper jar exists
-        run: |
-          if [ ! -f gradle/wrapper/gradle-wrapper.jar ]; then
-            gradle wrapper --gradle-version 8.7
-          fi
-          chmod +x gradlew
-
-             - name: Build Debug APK
+      - name: Build Debug APK
         run: gradle assembleDebug --stacktrace
 
       - name: Upload Debug APK
@@ -41,3 +34,4 @@ jobs:
         with:
           name: lalu-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
